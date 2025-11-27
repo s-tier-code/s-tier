@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>S-Tier Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="top-banner">
+        FREE SHIPPING ON ORDERS OVER $50 | USE CODE: STRENGTH24
+    </div>
+
+    <nav>
+
+        <div class="logo">
+    <img src="/photos/logo-brand.gif" alt="S-TIER">
+</div>
+
+        <div class="nav-center-right">
+            <ul class="nav-links">
+                <li><a href="#straps">Straps</a></li>
+                <li><a href="#apparel">Apparel</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+<div class="nav-right">
+    <div class="search-container">
+        <input type="text" class="search-input" placeholder="Search">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+    </div>
+<div class="user-icon" onclick="window.location.href='signin.html'">
+    <i class="fa-solid fa-user"></i>
+</div>
+    <div class="wishlist-icon">
+        <i class="fa-solid fa-heart"></i>
+        <span class="wishlist-badge" id="wishlistBadge" style="display: none;">0</span>
+    </div>
+    <div class="cart-icon" onclick="showCart()">
+        <i class="fa-solid fa-cart-shopping" style="color: black; transform: scaleX(-1);"></i>
+        <span class="cart-badge" id="cartBadge" style="display: none;">0</span>
+    </div>
+</div>
+    </nav>
+
+    <div class="cart-overlay" onclick="closeCart()"></div>
+    <div class="cart-modal">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button class="cart-close" onclick="closeCart()">×</button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer">
+            <div class="cart-empty">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span class="cart-total-label">Total:</span>
+                <span class="cart-total-price" id="cartTotal">$0.00</span>
+            </div>
+            <button class="cart-checkout">PROCEED TO CHECKOUT</button>
+        </div>
+    </div>
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">Est. 2024</div>
+            <h1>Built for<br>Strength</h1>
+            <p class="hero-desc">Discover premium lifting equipment and athletic wear designed for those who refuse to
+                settle for anything less than excellence.</p>
+            <a href="#straps" class="hero-cta">EXPLORE COLLECTION</a>
+        </div>
+    </section>
+
+    <section class="section" id="straps">
+        <div class="section-header">
+            <div class="section-tag">Essential Equipment</div>
+            <h2 class="section-title">Lifting Straps</h2>
+            <p class="section-subtitle">Engineered for maximum grip strength and durability. Each strap is crafted with
+                precision to support your heaviest lifts.</p>
+        </div>
+        <div class="products" id="strapsGrid"></div>
+    </section>
+
+    <div class="divider-section">
+        <div class="divider-content">
+            <h3>Engineered for Performance</h3>
+            <p>Every piece of equipment we create is tested by professional athletes and crafted with materials that
+                withstand the most intense training sessions.</p>
+        </div>
+    </div>
+
+    <section class="section dark-section" id="apparel">
+        <div class="section-header">
+            <div class="section-tag">Premium Athletic Wear</div>
+            <h2 class="section-title">Gym Apparel</h2>
+            <p class="section-subtitle">Where performance meets style. Our apparel collection is designed to move with
+                you through every rep, set, and personal record.</p>
+        </div>
+        <div class="products" id="apparelGrid"></div>
+    </section>
+
+    <section class="newsletter">
+        <h3>Join the S-TIER Community</h3>
+        <p>Get exclusive access to new releases, training tips, and special offers.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit">SUBSCRIBE</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h4>S-TIER</h4>
+                <p>Premium gym equipment and athletic wear for those who demand excellence. Built by athletes, for
+                    athletes.</p>
+            </div>
+            <div class="footer-column">
+                <h5>Shop</h5>
+                <ul>
+                    <li><a href="#straps">Lifting Straps</a></li>
+                    <li><a href="#apparel">Apparel</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">Collections</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h5>Support</h5>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Ambassadors</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2024 S-TIER. All Rights Reserved.
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
